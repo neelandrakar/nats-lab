@@ -14,7 +14,17 @@ export default function Footer() {
             className="h-6 w-auto object-contain opacity-80 hover:opacity-100 transition-opacity"
           />
         </Link>
-        <span>© 2026 NATS Lab · Software • Web • Automation</span>
+        <div className="flex flex-wrap items-center gap-4 text-xs text-[#6d6d68]">
+          <span>© 2026 NATS Lab · Software • Web • Automation</span>
+          <span className="hidden sm:inline text-[#deddd6]">•</span>
+          <Link href="/privacy" className="hover:text-[#171717] transition-colors underline-offset-4 hover:underline">
+            Privacy Policy
+          </Link>
+          <span className="text-[#deddd6]">•</span>
+          <Link href="/terms" className="hover:text-[#171717] transition-colors underline-offset-4 hover:underline">
+            Terms of Service
+          </Link>
+        </div>
       </div>
     </footer>
   );

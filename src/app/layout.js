@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import AiChatbot from "@/components/AiChatbot";
+import GoogleAdSense from "@/components/GoogleAdSense";
 import { siteConfig } from "@/lib/config";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -50,20 +51,17 @@ export const metadata = {
     ],
     shortcut: '/natslab_tab.png',
     apple: '/apple-icon.png',
-  }
+  },
+  other: {
+    'google-adsense-account': 'ca-pub-3501798259267678',
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <head>
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3501798259267678"
-          crossOrigin="anonymous"
-        />
-      </head>
       <body className={`${inter.className} antialiased min-h-screen flex flex-col`}>
+        <GoogleAdSense publisherId="ca-pub-3501798259267678" />
         <Navbar />
         <main className="flex-grow">
           {children}

@@ -7,7 +7,7 @@ export default function robots() {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: "/admin", // Protect admin workspace from index visibility
+      disallow: ["/admin", "/user", "/login", "/signup", "/api"],
     },
     sitemap: `${baseUrl}/sitemap.xml`,
   };
